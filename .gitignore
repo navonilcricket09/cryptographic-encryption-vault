@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.vault
+*.key.enc
+demo_input/
+demo_restored/
+demo_recovered/
+desktop.ini
+old_demo_*/
+desktop.ini
+old_demo_*/
+desktop.ini
